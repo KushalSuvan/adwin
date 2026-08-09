@@ -16,4 +16,8 @@ public class WindowResult {
         this.delay = delay;
     }
 
+    @Override
+    public String toString() {
+        return windowStart + "," + windowEnd + "," + count + "," + delay;
+    }
 }

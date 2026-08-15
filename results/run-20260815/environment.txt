@@ -1,0 +1,15 @@
+Git commit: d1a677bc189d0fbb3efaa423e8aa36f0f328fcb6
+Date: 2026-08-15T10:55:21+05:30
+CPU: AMD Ryzen 7 5800H with Radeon Graphics, 16 threads (8 cores x 2 SMT)
+RAM: 14Gi total
+OS: Debian GNU/Linux 13 (trixie), kernel 6.12.100+deb13-amd64
+JDK: openjdk version "17.0.18" 2026-01-20
+Flink: 1.18.1
+Dataset: data/DEBS2012-mini-timing.tsv (10,000 real DEBS2012 event timestamps,
+  synthetic ingestion-time jitter: base 100ms +/- 50ms, ~1.5% arrival-order swaps)
+Command:
+  java --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED \
+    -cp target/flink-adaptive-1.0-SNAPSHOT.jar org.kronos.ComparisonJob \
+    --input data/DEBS2012-mini-timing.tsv \
+    --allowed-lateness 1000 --window-size 1000 \
+    --warmup 500 --late-threshold 0.1 --sensitivity-ratio 1.0

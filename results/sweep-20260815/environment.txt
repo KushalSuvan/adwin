@@ -1,0 +1,6 @@
+Git commit: d1a677bc189d0fbb3efaa423e8aa36f0f328fcb6
+Date: 2026-08-15T11:11:05+05:30
+Dataset: data/DEBS2012-sweep-timing.tsv (40,000 real DEBS2012 event timestamps,
+  synthetic ingestion jitter base 100ms +/- 50ms, ~1.5% arrival-order swaps, seed=42)
+Throttle: 2ms/event (reduced from 10ms default to keep sweep runtime reasonable)
+Fixed params unless swept: window-size=1000ms, warmup=500, sensitivity-ratio=1.0

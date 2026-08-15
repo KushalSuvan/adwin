@@ -122,6 +122,41 @@ Input is the [DEBS 2012 Grand Challenge](https://debs.org/grand-challenges/2012/
 
 ---
 
+## Results
+
+Watermarks aren't just a config value — they're a *process*, unfolding differently over the life
+of a stream depending on which generator is driving them. Periodic ticks forward in small, steady
+steps on a wall-clock timer. Adaptive sits still, then leaps — only moving when ADWIN confirms a
+real drift and the late-ratio gate says it's safe to:
+
+<p align="center">
+  <img src="docs/img/watermark_progression.gif" alt="Animated comparison of periodic (steady small ticks) vs adaptive (rare, large leaps) watermark progression over event time" width="640">
+</p>
+
+That difference in *how* the watermark moves is what drives the tradeoff below — measured across
+an 11-config parameter sweep on 40,000 real DEBS 2012 events (full methodology and raw logs in
+[`results/sweep-20260815/SWEEP_RESULTS.md`](results/sweep-20260815/SWEEP_RESULTS.md)):
+
+<p align="center">
+  <img src="docs/img/tradeoff_dark.png" alt="Scatter plot of dropped percent vs average window delay for periodic and adaptive watermark generators, with error bars" width="640">
+</p>
+
+<p align="center">
+  <img src="docs/img/window_delay_dark.png" alt="Line chart of mean, median, and p90 window delay for each of 11 swept configurations" width="720">
+</p>
+
+Adaptive drops consistently fewer events than periodic across the whole swept range, at the cost
+of consistently higher delay — the same completeness/latency tradeoff the source paper's Table 3
+describes, just landing on a different point of the curve. One unexpected finding surfaced by the
+sweep: the `late-threshold` parameter barely matters between `l=0.01` and `l=0.5` (bit-identical
+output across all six) — flagged as an open question in the write-up rather than smoothed over.
+
+A separate 3-run repeatability check ([`results/run-20260815/RESULTS.md`](results/run-20260815/RESULTS.md))
+found that **adaptive is fully deterministic run-to-run**, while **periodic has minor jitter** —
+because periodic's watermark timing is tied to Flink's wall-clock timer, not the data itself.
+
+---
+
 ## Status & known limitations
 
 This is a lab/coursework reproduction, not a polished benchmark suite — worth being upfront about where it currently falls short of the paper's own results:
@@ -131,8 +166,6 @@ This is a lab/coursework reproduction, not a polished benchmark suite — worth 
 - **Single-node, `parallelism(1)`.** No distributed-state or checkpointing concerns explored yet.
 
 None of that changes the core result that matters for this assignment: the adaptive generator's watermark decisions do respond to the stream's own timing, where the periodic one is blind to it by construction.
-
-Measured periodic-vs-adaptive numbers, raw logs, and machine/commit details for a real run are in [`results/run-20260815/RESULTS.md`](results/run-20260815/RESULTS.md).
 
 ---
 

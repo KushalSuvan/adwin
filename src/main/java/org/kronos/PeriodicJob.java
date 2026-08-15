@@ -16,34 +16,22 @@ import org.apache.flink.connector.file.src.FileSource;
 import org.apache.flink.connector.file.src.reader.TextLineInputFormat;
 
 public class PeriodicJob {
-    
+
     public static void main(String[] args) throws Exception {
-        // AtomicLong totalInput = new AtomicLong();
-        // AtomicLong totalWindowed = new AtomicLong();
+        String inputPath = getArg(args, "--input", "/home/kronos/adwin/data/DEBS2012-mini.txt");
+        String strategy = getArg(args, "--strategy", "periodic");
 
-
-        StreamExecutionEnvironment env = 
+        StreamExecutionEnvironment env =
             StreamExecutionEnvironment.getExecutionEnvironment();
 
         env.setRuntimeMode(RuntimeExecutionMode.STREAMING); // This was important, else Flink was running Batch jobs
         env.setParallelism(1);
 
-        // DataStream<Long> source = 
-        //     env.fromElements(
-        //         1000L, 1010L, 1020L,
-        //         1030L, 1040L, 1050L,
-        //         990L, 1060L, 1070L,
-        //         1080L, 1090L, 1100L,
-        //         980L
-        //     );
-        Long lateness;
-
-
-        FileSource<String> source = 
+        FileSource<String> source =
             FileSource
                 .forRecordStreamFormat(
                     new TextLineInputFormat(),
-                    new Path("/home/kronos/adwin/data/DEBS2012-mini.txt")
+                    new Path(inputPath)
             ).build();
 
         DataStream<String> lines = 
@@ -69,11 +57,14 @@ public class PeriodicJob {
             .rebalance()
             .map(new ThrottleMap());
 
-        WatermarkStrategy<Event> wmStrategy = 
+        WatermarkStrategy<Event> wmStrategy =
             new WatermarkStrategy<Event>() {
-                
+
                 @Override
                 public WatermarkGenerator<Event> createWatermarkGenerator(WatermarkGeneratorSupplier.Context context) {
+                    if (strategy.equals("adaptive")) {
+                        return new AdaptiveGenerator(10000, 0.1, 1.0);
+                    }
                     return new PeriodicGenerator(1000);
                 }
 
@@ -115,5 +106,14 @@ public class PeriodicJob {
 
 
         env.execute("Periodic Watermark Job");
+    }
+
+    private static String getArg(String[] args, String name, String defaultValue) {
+        for (int i = 0; i < args.length - 1; i++) {
+            if (args[i].equals(name)) {
+                return args[i + 1];
+            }
+        }
+        return defaultValue;
     }
 }

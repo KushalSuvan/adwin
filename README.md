@@ -2,7 +2,7 @@
 
 Watermark generation in event-time stream processing decides when a system is willing to say *"no more data older than this timestamp is coming."* Get it wrong and you either wait forever for stragglers, or you silently drop late data. Most engines (Flink included) generate watermarks **periodically**, with a fixed maximum-lateness bound chosen up front — a bound that has no way to react if the stream's arrival characteristics change mid-run.
 
-This project reimplements and evaluates an **adaptive** alternative: treat the drift in a stream's arrival delay as a *concept drift* problem, borrowed straight from streaming machine learning, and use [ADWIN](https://link.springer.com/chapter/10.1007/978-3-540-73173-9_11) (Bifet & Gavaldà, SDM 2007) to decide *when* a new watermark is warranted and *what value* it should take — no fixed period, no priori tuning.
+This project reimplements and evaluates an **adaptive** alternative: treat the drift in a stream's arrival delay as a *concept drift* problem, borrowed straight from streaming machine learning, and use [ADWIN](https://link.springer.com/chapter/10.1007/978-3-540-73173-9_11) (Bifet & Gavaldà, SDM 2007) to decide *when* a new watermark is warranted and *what value* it should take — no fixed period, no a priori tuning.
 
 It follows the design in:
 

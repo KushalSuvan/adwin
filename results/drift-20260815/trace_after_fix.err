@@ -1,0 +1,118 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+DBG evt=500 eventTime=1329929198957 skew=0.254 drift=false m=378 delta=1.0000 lateEl=0 totalEl=500 watermark=-9223372036854775808
+DBG evt=1000 eventTime=1329929203927 skew=0.373 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1000 watermark=-9223372036854775808
+DBG evt=1500 eventTime=1329929209017 skew=0.164 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1500 watermark=-9223372036854775808
+DBG evt=2000 eventTime=1329929213986 skew=0.220 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2000 watermark=-9223372036854775808
+DBG evt=2500 eventTime=1329929218926 skew=0.347 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2500 watermark=-9223372036854775808
+DBG evt=3000 eventTime=1329929223976 skew=0.164 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3000 watermark=-9223372036854775808
+DBG evt=3500 eventTime=1329929229016 skew=0.135 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3500 watermark=-9223372036854775808
+DBG evt=4000 eventTime=1329929233956 skew=0.307 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4000 watermark=-9223372036854775808
+DBG evt=4500 eventTime=1329929239147 skew=0.177 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4500 watermark=-9223372036854775808
+DBG evt=5000 eventTime=1329929244097 skew=0.230 drift=false m=378 delta=1.0000 lateEl=0 totalEl=5000 watermark=-9223372036854775808
+DBG FORCE-RESET evt=5000 lateEl=0 totalEl=5000
+DBG evt=5500 eventTime=1329929249147 skew=0.135 drift=false m=378 delta=1.0000 lateEl=0 totalEl=500 watermark=-9223372036854775808
+DBG evt=6000 eventTime=1329929254047 skew=0.384 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1000 watermark=-9223372036854775808
+DBG evt=6500 eventTime=1329929259057 skew=0.394 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1500 watermark=-9223372036854775808
+DBG evt=7000 eventTime=1329929264127 skew=0.169 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2000 watermark=-9223372036854775808
+DBG evt=7500 eventTime=1329929269126 skew=0.177 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2500 watermark=-9223372036854775808
+DBG evt=8000 eventTime=1329929274086 skew=0.257 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3000 watermark=-9223372036854775808
+DBG evt=8500 eventTime=1329929279116 skew=0.265 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3500 watermark=-9223372036854775808
+DBG evt=9000 eventTime=1329929284226 skew=0.286 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4000 watermark=-9223372036854775808
+DBG evt=9500 eventTime=1329929289237 skew=0.196 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4500 watermark=-9223372036854775808
+DBG evt=10000 eventTime=1329929294247 skew=0.204 drift=false m=378 delta=1.0000 lateEl=0 totalEl=5000 watermark=-9223372036854775808
+DBG FORCE-RESET evt=10000 lateEl=0 totalEl=5000
+DBG evt=10500 eventTime=1329929299197 skew=0.368 drift=false m=378 delta=1.0000 lateEl=0 totalEl=500 watermark=-9223372036854775808
+DBG evt=11000 eventTime=1329929304257 skew=0.164 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1000 watermark=-9223372036854775808
+DBG evt=11500 eventTime=1329929309177 skew=0.397 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1500 watermark=-9223372036854775808
+DBG evt=12000 eventTime=1329929314217 skew=0.275 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2000 watermark=-9223372036854775808
+DBG evt=12500 eventTime=1329929319227 skew=0.307 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2500 watermark=-9223372036854775808
+DBG evt=13000 eventTime=1329929324196 skew=0.392 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3000 watermark=-9223372036854775808
+DBG evt=13500 eventTime=1329929329176 skew=0.397 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3500 watermark=-9223372036854775808
+DBG evt=14000 eventTime=1329929334186 skew=0.373 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4000 watermark=-9223372036854775808
+DBG evt=14500 eventTime=1329929339297 skew=0.148 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4500 watermark=-9223372036854775808
+DBG evt=15000 eventTime=1329929344237 skew=0.193 drift=false m=378 delta=1.0000 lateEl=0 totalEl=5000 watermark=-9223372036854775808
+DBG FORCE-RESET evt=15000 lateEl=0 totalEl=5000
+DBG evt=15500 eventTime=1329929349227 skew=0.288 drift=false m=378 delta=1.0000 lateEl=0 totalEl=500 watermark=-9223372036854775808
+DBG evt=16000 eventTime=1329929354157 skew=0.392 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1000 watermark=-9223372036854775808
+DBG evt=16500 eventTime=1329929359427 skew=0.262 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1500 watermark=-9223372036854775808
+DBG evt=17000 eventTime=1329929364467 skew=0.196 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2000 watermark=-9223372036854775808
+DBG evt=17500 eventTime=1329929369447 skew=0.217 drift=false m=378 delta=1.0000 lateEl=0 totalEl=2500 watermark=-9223372036854775808
+DBG evt=18000 eventTime=1329929374467 skew=0.135 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3000 watermark=-9223372036854775808
+DBG evt=18500 eventTime=1329929379416 skew=0.310 drift=false m=378 delta=1.0000 lateEl=0 totalEl=3500 watermark=-9223372036854775808
+DBG evt=19000 eventTime=1329929384436 skew=0.265 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4000 watermark=-9223372036854775808
+DBG evt=19500 eventTime=1329929389427 skew=0.325 drift=false m=378 delta=1.0000 lateEl=0 totalEl=4500 watermark=-9223372036854775808
+DBG evt=20000 eventTime=1329929394477 skew=0.161 drift=false m=378 delta=1.0000 lateEl=0 totalEl=5000 watermark=-9223372036854775808
+DBG FORCE-RESET evt=20000 lateEl=0 totalEl=5000
+DBG evt=20500 eventTime=1329929399417 skew=0.257 drift=false m=378 delta=1.0000 lateEl=0 totalEl=500 watermark=-9223372036854775808
+DBG evt=21000 eventTime=1329929404477 skew=0.175 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1000 watermark=-9223372036854775808
+DBG evt=21500 eventTime=1329929409437 skew=0.286 drift=false m=378 delta=1.0000 lateEl=0 totalEl=1500 watermark=-9223372036854775808
+DBG DRIFT evt=21502 eventTime=1329929409477 skew=1.611 m=378 delta=1.0000 lateEl=0 totalEl=1502 lateRatio=0.0000
+DBG EMIT evt=21502 watermark=1329929409159 m=378
+DBG DRIFT evt=21525 eventTime=1329929409517 skew=2.561 m=378 delta=1.0000 lateEl=0 totalEl=23 lateRatio=0.0000
+DBG EMIT evt=21525 watermark=1329929409569 m=378
+DBG DRIFT evt=21729 eventTime=1329929411967 skew=1.410 m=378 delta=1.0000 lateEl=2 totalEl=204 lateRatio=0.0098
+DBG EMIT evt=21729 watermark=1329929411589 m=378
+DBG DRIFT evt=21914 eventTime=1329929413377 skew=2.701 m=378 delta=1.0000 lateEl=2 totalEl=185 lateRatio=0.0108
+DBG EMIT evt=21914 watermark=1329929413399 m=378
+DBG DRIFT evt=21933 eventTime=1329929413847 skew=1.862 m=378 delta=1.0000 lateEl=1 totalEl=19 lateRatio=0.0526
+DBG EMIT evt=21933 watermark=1329929413569 m=378
+DBG evt=22000 eventTime=1329929414577 skew=1.701 drift=false m=378 delta=1.0000 lateEl=1 totalEl=67 watermark=1329929413569
+DBG DRIFT evt=22247 eventTime=1329929416667 skew=2.796 m=378 delta=1.0000 lateEl=1 totalEl=314 lateRatio=0.0032
+DBG EMIT evt=22247 watermark=1329929416709 m=378
+DBG DRIFT evt=22287 eventTime=1329929417487 skew=1.735 m=378 delta=1.0000 lateEl=0 totalEl=40 lateRatio=0.0000
+DBG EMIT evt=22287 watermark=1329929417189 m=378
+DBG DRIFT evt=22425 eventTime=1329929418517 skew=2.862 m=378 delta=1.0000 lateEl=4 totalEl=138 lateRatio=0.0290
+DBG EMIT evt=22425 watermark=1329929418599 m=378
+DBG evt=22500 eventTime=1329929419577 skew=1.704 drift=false m=378 delta=1.0000 lateEl=2 totalEl=75 watermark=1329929418599
+DBG DRIFT evt=22527 eventTime=1329929419897 skew=1.664 m=378 delta=1.0000 lateEl=2 totalEl=102 lateRatio=0.0196
+DBG EMIT evt=22527 watermark=1329929419519 m=378
+DBG DRIFT evt=22610 eventTime=1329929420777 skew=1.368 m=378 delta=1.0000 lateEl=0 totalEl=83 lateRatio=0.0000
+DBG EMIT evt=22610 watermark=1329929420399 m=378
+DBG DRIFT evt=22626 eventTime=1329929420407 skew=2.876 m=378 delta=1.0000 lateEl=2 totalEl=16 lateRatio=0.1250
+DBG BACKOFF evt=22626 newM=1087 newDelta=0.5000
+DBG DRIFT evt=22630 eventTime=1329929420677 skew=0.777 m=1087 delta=0.5000 lateEl=3 totalEl=20 lateRatio=0.1500
+DBG BACKOFF evt=22630 newM=1087 newDelta=0.2500
+DBG evt=23000 eventTime=1329929424587 skew=0.622 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=390 watermark=1329929420399
+DBG evt=23500 eventTime=1329929429207 skew=0.932 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=890 watermark=1329929420399
+DBG evt=24000 eventTime=1329929434296 skew=0.888 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=1390 watermark=1329929420399
+DBG evt=24500 eventTime=1329929439427 skew=0.742 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=1890 watermark=1329929420399
+DBG evt=25000 eventTime=1329929444407 skew=0.774 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=2390 watermark=1329929420399
+DBG evt=25500 eventTime=1329929449237 skew=0.975 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=2890 watermark=1329929420399
+DBG evt=26000 eventTime=1329929454637 skew=0.580 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=3390 watermark=1329929420399
+DBG evt=26500 eventTime=1329929459267 skew=0.885 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=3890 watermark=1329929420399
+DBG evt=27000 eventTime=1329929464367 skew=0.812 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=4390 watermark=1329929420399
+DBG evt=27500 eventTime=1329929469737 skew=0.489 drift=false m=1087 delta=0.2500 lateEl=3 totalEl=4890 watermark=1329929420399
+DBG FORCE-RESET evt=27610 lateEl=3 totalEl=5000
+DBG evt=28000 eventTime=1329929474507 skew=0.671 drift=false m=1087 delta=0.2500 lateEl=0 totalEl=390 watermark=1329929420399
+DBG evt=28500 eventTime=1329929479527 skew=0.816 drift=false m=1087 delta=0.2500 lateEl=0 totalEl=890 watermark=1329929420399
+DBG evt=29000 eventTime=1329929484667 skew=0.686 drift=false m=1087 delta=0.2500 lateEl=0 totalEl=1390 watermark=1329929420399
+DBG DRIFT evt=29447 eventTime=1329929489687 skew=0.099 m=1087 delta=0.2500 lateEl=0 totalEl=1837 lateRatio=0.0000
+DBG EMIT evt=29447 watermark=1329929488630 m=1087
+DBG evt=29500 eventTime=1329929489937 skew=0.126 drift=false m=1087 delta=0.5000 lateEl=0 totalEl=53 watermark=1329929488630
+DBG DRIFT evt=29589 eventTime=1329929490557 skew=0.089 m=1087 delta=0.5000 lateEl=0 totalEl=142 lateRatio=0.0000
+DBG EMIT evt=29589 watermark=1329929489470 m=1087
+DBG DRIFT evt=29608 eventTime=1329929490717 skew=0.073 m=1087 delta=1.0000 lateEl=0 totalEl=19 lateRatio=0.0000
+DBG EMIT evt=29608 watermark=1329929489640 m=1087
+DBG evt=30000 eventTime=1329929494847 skew=-0.106 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=392 watermark=1329929489640
+DBG evt=30500 eventTime=1329929499617 skew=0.116 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=892 watermark=1329929489640
+DBG evt=31000 eventTime=1329929504647 skew=0.087 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=1392 watermark=1329929489640
+DBG evt=31500 eventTime=1329929509667 skew=0.048 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=1892 watermark=1329929489640
+DBG evt=32000 eventTime=1329929514637 skew=0.107 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=2392 watermark=1329929489640
+DBG evt=32500 eventTime=1329929519637 skew=0.073 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=2892 watermark=1329929489640
+DBG evt=33000 eventTime=1329929524617 skew=0.103 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=3392 watermark=1329929489640
+DBG evt=33500 eventTime=1329929530127 skew=0.073 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=3892 watermark=1329929489640
+DBG evt=34000 eventTime=1329929535067 skew=0.119 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=4392 watermark=1329929489640
+DBG evt=34500 eventTime=1329929540148 skew=0.048 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=4892 watermark=1329929489640
+DBG FORCE-RESET evt=34608 lateEl=0 totalEl=5000
+DBG evt=35000 eventTime=1329929545128 skew=0.074 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=392 watermark=1329929489640
+DBG evt=35500 eventTime=1329929550097 skew=0.126 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=892 watermark=1329929489640
+DBG evt=36000 eventTime=1329929555107 skew=0.109 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=1392 watermark=1329929489640
+DBG evt=36500 eventTime=1329929560137 skew=0.097 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=1892 watermark=1329929489640
+DBG evt=37000 eventTime=1329929565097 skew=0.106 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=2392 watermark=1329929489640
+DBG evt=37500 eventTime=1329929570127 skew=0.071 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=2892 watermark=1329929489640
+DBG evt=38000 eventTime=1329929575147 skew=0.056 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=3392 watermark=1329929489640
+DBG evt=38500 eventTime=1329929580137 skew=0.074 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=3892 watermark=1329929489640
+DBG evt=39000 eventTime=1329929585097 skew=0.132 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=4392 watermark=1329929489640
+DBG evt=39500 eventTime=1329929590488 skew=0.095 drift=false m=1087 delta=1.0000 lateEl=0 totalEl=4892 watermark=1329929489640

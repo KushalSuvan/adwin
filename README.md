@@ -155,6 +155,22 @@ A separate 3-run repeatability check ([`results/run-20260815/RESULTS.md`](result
 found that **adaptive is fully deterministic run-to-run**, while **periodic has minor jitter** —
 because periodic's watermark timing is tied to Flink's wall-clock timer, not the data itself.
 
+Does adaptive actually *react* to real change, or just stay conservatively still? Testing that
+properly meant injecting one — a mid-stream congestion burst into an otherwise-stationary stream
+([`results/drift-20260815/DRIFT_RESULTS.md`](results/drift-20260815/DRIFT_RESULTS.md)). Along the
+way this surfaced and fixed two real bugs (an unbounded synthetic out-of-order swap that produced
+unrealistic outliers, and a sensitivity-decay lockout in `AdaptiveGenerator` with no recovery
+path), plus documented one real, unfixed limitation (the list-based `ADWin` eventually saturates
+on long streams and stops detecting further drift). After both fixes:
+
+<p align="center">
+  <img src="results/drift-20260815/drift_response.png" alt="Line chart of window delay over time for periodic and adaptive around an injected congestion burst, showing adaptive spiking in reaction to the burst while periodic stays flat" width="720">
+</p>
+
+Adaptive visibly spikes in reaction to the burst (periodic, blind to content, doesn't react at
+all) and recovers back to baseline once the burst ends — the mechanism working as intended, once
+it wasn't already dead from an earlier bug.
+
 ---
 
 ## Status & known limitations

@@ -6,7 +6,7 @@ This project reimplements and evaluates an **adaptive** alternative: treat the d
 
 It follows the design in:
 
-> Ahmed Awad, Jonas Traub, Sherif Sakr. **"Adaptive Watermarks: A Concept Drift-based Approach for Predicting Event-Time Progress in Data Streams."** EDBT 2019. [[PDF]](https://openproceedings.org/2019/conf/edbt/EDBT19_paper_211.pdf)
+> Ahmed Awad, Jonas Traub, Sherif Sakr. **"Adaptive Watermarks: A Concept Drift-based Approach for Predicting Event-Time Progress in Data Streams."** EDBT 2019. [[PDF]](https://openproceedings.org/2019/conf/edbt/EDBT19_paper_211.pdf) · [DOI: 10.5441/002/edbt.2019.71](https://doi.org/10.5441/002/edbt.2019.71)
 
 > Built during a research-lab internship, as an assignment for **DAS 736 — Streaming Data Systems**. Scope and direction were largely self-driven from the paper — the lab's larger goal for this work wasn't fully specified to me at the time.
 
@@ -131,6 +131,8 @@ This is a lab/coursework reproduction, not a polished benchmark suite — worth 
 - **Single-node, `parallelism(1)`.** No distributed-state or checkpointing concerns explored yet.
 
 None of that changes the core result that matters for this assignment: the adaptive generator's watermark decisions do respond to the stream's own timing, where the periodic one is blind to it by construction.
+
+Measured periodic-vs-adaptive numbers, raw logs, and machine/commit details for a real run are in [`results/run-20260815/RESULTS.md`](results/run-20260815/RESULTS.md).
 
 ---
 

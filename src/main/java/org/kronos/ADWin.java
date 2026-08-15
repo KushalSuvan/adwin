@@ -9,6 +9,12 @@ import java.util.Deque;
  *
  * List-based implementation (no exponential-histogram bucket compression) --
  * adequate for the mini/sample streams this project runs against.
+ *
+ * Known limitation, confirmed empirically (see results/drift-20260815/DRIFT_RESULTS.md): because
+ * this window is never bounded except by what a detected change prunes, on long enough streams it
+ * accumulates enough stable history that no new local fluctuation can shift the aggregate mean
+ * past the Hoeffding-bound threshold anymore -- drift detection effectively stops. The original
+ * algorithm avoids this via bucket merging as the window grows; that's not implemented here.
  */
 public class ADWin {
 

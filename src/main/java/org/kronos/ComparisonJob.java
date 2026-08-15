@@ -23,6 +23,7 @@ import org.apache.flink.streaming.api.windowing.time.Time;
  * Usage: --input &lt;path to DEBS2012 tab-separated file&gt;
  *        [--allowed-lateness 1000] [--window-size 1000]
  *        [--warmup 10000] [--late-threshold 0.1] [--sensitivity-ratio 1.0]
+ *        [--throttle-ms 10]
  */
 public class ComparisonJob {
 
@@ -33,13 +34,14 @@ public class ComparisonJob {
         long warmup = Long.parseLong(getArg(args, "--warmup", "10000"));
         double lateThreshold = Double.parseDouble(getArg(args, "--late-threshold", "0.1"));
         double sensitivityRatio = Double.parseDouble(getArg(args, "--sensitivity-ratio", "1.0"));
+        long throttleMs = Long.parseLong(getArg(args, "--throttle-ms", "10"));
 
         StreamExecutionEnvironment env = StreamExecutionEnvironment.getExecutionEnvironment();
         env.setRuntimeMode(RuntimeExecutionMode.STREAMING);
         env.setParallelism(1);
 
-        DataStream<Event> periodicEvents = readEvents(env, inputPath, "debs-2012-periodic");
-        DataStream<Event> adaptiveEvents = readEvents(env, inputPath, "debs-2012-adaptive");
+        DataStream<Event> periodicEvents = readEvents(env, inputPath, "debs-2012-periodic", throttleMs);
+        DataStream<Event> adaptiveEvents = readEvents(env, inputPath, "debs-2012-adaptive", throttleMs);
 
         DataStream<WindowResult> periodicResults = periodicEvents
                 .assignTimestampsAndWatermarks(watermarkStrategy(() -> new PeriodicGenerator(allowedLateness)))
@@ -65,7 +67,7 @@ public class ComparisonJob {
         env.execute("Periodic vs Adaptive Watermark Comparison (DEBS 2012)");
     }
 
-    private static DataStream<Event> readEvents(StreamExecutionEnvironment env, String inputPath, String sourceName) {
+    private static DataStream<Event> readEvents(StreamExecutionEnvironment env, String inputPath, String sourceName, long throttleMs) {
         FileSource<String> source = FileSource
                 .forRecordStreamFormat(new TextLineInputFormat(), new Path(inputPath))
                 .build();
@@ -78,7 +80,7 @@ public class ComparisonJob {
                     return new Event(eventTime, processingTime);
                 })
                 .rebalance()
-                .map(new ThrottleMap());
+                .map(new ThrottleMap(throttleMs));
     }
 
     private interface GeneratorSupplier extends java.io.Serializable {
